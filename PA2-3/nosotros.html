@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>popeyes</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="estilo.css">
+    <style>
+        .cuerpo{
+            display: grid;
+            grid-template-areas: 
+                                   "nosotros nosotros banner"
+                                   "nosoimg nosoimg banner"             
+                                      ;
+            gap: 15px;
+        }
+        .nosotros{
+            grid-area: nosotros;
+            text-align: left;
+        }
+        .banner{
+            grid-area: banner;
+
+        }
+        .banner img{
+            width: 100%;
+            border-radius: 8px;
+        }
+    
+        .nosoimg{
+            grid-area: nosoimg;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            
+
+        }
+        .nosoimg img{
+            width: 50%;
+            height: 50%;
+            object-fit: cover;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="pagina-blog">
+       <header class="cabecera">
+        <h1>POPEYES</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="fa-solid fa-drumstick-bite"></i>INICIO</a></li>
+                <li><a href="blog.html"><i class="fa-solid fa-egg"></i>BLOG</a></li>
+                <li><a href="galeria.html"><i class="fa-solid fa-images"></i>GALERÍA</a></li>
+                <li><a href="videos.html"><i class="fa-solid fa-video"></i>VIDEOS</a></li>
+                <li><a href="contactos.html"><i class="fa-solid fa-address-card"></i>CONTACTO</a></li>
+                <li><a href="nosotros.html"><i class="fa-solid fa-users"></i>NOSOTROS</a></li>                
+            </ul>
+        </nav>
+       </header> 
+
+       <main class="cuerpo">
+        <div class="nosotros">
+
+            <h3>¿Quienes somos?</h3>
+
+            <p>En 1972, el empresario Alvin C. Copeland Sr. inauguró el primer Popeyes en Arabi, Nueva Orleans, bajo el nombre de Chicken on the Run. 
+                A pesar de ofrecer un menú de pollo frito tradicional del sur, 
+                el restaurante enfrentó dificultades para atraer clientes y destacar en el competitivo mercado.
+
+                Sin embargo, Copeland perseveró y, inspirado por la cocina cajún, creó una receta de pollo con un toque de especias. 
+                Así, cambió el nombre del restaurante a «Popeyes», en honor al detective Popeye Doyle de la película The French Connection, 
+                y comenzó a servir el famoso pollo picante al estilo de Nueva Orleans que conocemos hoy.</p>
+
+                <p>En Popeyes no tomamos atajos. Nuestro pollo es cocinado a la perfección y todo en el menú es producto del trabajo de chefs profesionales. <br>
+                La calidad lleva tiempo. Por eso marinamos nuestro pollo durante 12 horas en nuestra mezcla de especias de Louisiana. Así logramos nuestro sabor único e irresistible.</p>
+    
+        </div>
+        <div class="banner">
+            <img src="img/side 1.jpeg" alt="side">
+        </div>
+        <div class="nosoimg">
+            <img src="img/noso1.jpeg" alt="noso1">
+            <img src="img/noso 2.jpeg" alt="noso2">
+
+        </div>
+       
+
+       </main>
+
+       <footer class="pie">
+        <a href="https://x.com/popeyes?lang=es"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.facebook.com/popeyesperu?fref=ts"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.instagram.com/popeyesperu/?hl=es"><i class="fa-brands fa-instagram"></i></a>
+       </footer>
+
+    </div>
+</body>
+</html>
